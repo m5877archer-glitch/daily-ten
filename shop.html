@@ -33,8 +33,18 @@
 </div>
 <script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "19de40f2795749c7beea08f80745705b"}'></script>
 <script>
+  // Holiday promo: QUIZ25 (25% off, everyone) applies automatically through Dec 10, 2026 Pacific.
+  var SHOP = "https://10everyday-shop.fourthwall.com/";
+  var PROMO = "https://10everyday-shop.fourthwall.com/promo/QUIZ25";
+  var dest = SHOP;
+  try {
+    var today = new Date().toLocaleDateString("en-CA", { timeZone: "America/Los_Angeles" });
+    if (today <= "2026-12-10") dest = PROMO;
+  } catch (e) {}
+  var a = document.querySelector(".status a");
+  if (a) a.href = dest;
   setTimeout(function () {
-    window.location.replace("https://10everyday-shop.fourthwall.com/");
+    window.location.replace(dest);
   }, 600);
 </script>
 </body>
