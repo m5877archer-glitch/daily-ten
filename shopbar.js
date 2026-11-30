@@ -29,6 +29,14 @@
     return "Gear for people who play 10Everyday.";
   }
 
+  function offer(t) {
+    // QUIZ25: 25% off for everyone through Dec 10, 2026. After that, the subscriber perk.
+    if (t.y === 2026 && (t.m === 11 || (t.m === 12 && t.d <= 10))) {
+      return 'Code <b style="display:inline;font-size:inherit;letter-spacing:.03em;">QUIZ25</b> takes 25% off.';
+    }
+    return "Subscribers get 20% off.";
+  }
+
   function track(path) {
     try {
       var back = location.pathname + location.search + location.hash;
@@ -67,7 +75,7 @@
     bar.innerHTML =
       '<div class="sbin">' +
         '<img src="/' + prod.img + '" alt="The 10Everyday ' + prod.name + '">' +
-        '<div class="sbt"><b>&#127873; The 10Everyday holiday shop</b>' + message(t) + ' Subscribers get 20% off.</div>' +
+        '<div class="sbt"><b>&#127873; The 10Everyday holiday shop</b>' + message(t) + ' ' + offer(t) + '</div>' +
         '<a class="sbgo" href="/shop" target="_blank" rel="noopener">Shop</a>' +
         '<button class="sbx" type="button" aria-label="Hide the shop bar for today">&times;</button>' +
       '</div>';
