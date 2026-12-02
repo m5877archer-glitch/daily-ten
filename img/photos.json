@@ -498,6 +498,30 @@
       "commons_file": "Moody_Beach,_Wells,_United_States_(Unsplash).jpg",
       "page": "https://commons.wikimedia.org/wiki/File:Moody_Beach,_Wells,_United_States_(Unsplash).jpg",
       "credit": "Moody Beach in Wells, Maine. Photo: Unsplash / Wikimedia Commons"
+    },
+    {
+      "file": "img/photos/thames-rotherhithe-late-afternoon.jpg",
+      "commons_file": "Late_Afternoon,_River_Thames,_Rotherhithe,_London_(40846314925).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Late_Afternoon,_River_Thames,_Rotherhithe,_London_(40846314925).jpg",
+      "credit": "The River Thames at Rotherhithe, London. Photo: Wikimedia Commons"
+    },
+    {
+      "file": "img/photos/senate-chamber-capitol.jpg",
+      "commons_file": "Senate_Chamber_LCCN2016822136.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Senate_Chamber_LCCN2016822136.jpg",
+      "credit": "The Senate chamber in the U.S. Capitol. Photo: Library of Congress / Wikimedia Commons"
+    },
+    {
+      "file": "img/photos/shiprock-new-mexico.jpg",
+      "commons_file": "Shiprock.snodgrass3.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Shiprock.snodgrass3.jpg",
+      "credit": "Shiprock, on the Navajo Nation in New Mexico. Photo: Bowie Snodgrass / Wikimedia Commons"
+    },
+    {
+      "file": "img/photos/gillette-stadium-night-rain.jpg",
+      "commons_file": "Gillette_Stadium_at_night_in_the_rain_November_2025.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Gillette_Stadium_at_night_in_the_rain_November_2025.jpg",
+      "credit": "Gillette Stadium on a rainy night. Photo: Wikimedia Commons"
     }
   ]
 }
