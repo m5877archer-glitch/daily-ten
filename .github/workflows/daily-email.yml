@@ -58,7 +58,8 @@ jobs:
           subject = "10Everyday, " + target.strftime("%A %B ") + str(target.day)
           # One-off subject lines for special editions, keyed by send date.
           SUBJECT_OVERRIDES = {"2026-10-30": "10Everyday, the Halloween edition",
-                               "2026-11-03": "10Everyday, the Election Day edition"}
+                               "2026-11-03": "10Everyday, the Election Day edition",
+                               "2026-12-04": "10Everyday, Friday December 4: 6 days to order gifts for Christmas"}
           subject = SUBJECT_OVERRIDES.get(target.date().isoformat(), subject)
 
           print("Now:      " + now.isoformat())
