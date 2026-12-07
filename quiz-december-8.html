@@ -343,11 +343,11 @@
     <button class="share" id="shareBtn">Stump a Friend</button>
     <div class="signup">
       <div class="skicker">Free, every weekday at 6 AM</div>
-      <h3>Get tomorrow's quiz by email</h3>
+      <h3 id="signupHead">Get tomorrow's quiz by email</h3>
       <div class="ssub" id="ssub">Ten questions on the day's news in your inbox, plus 20% off the holiday merch.</div>
       <form class="kitform" id="kitForm" action="https://app.kit.com/forms/9732657/subscriptions" method="post" data-sv-form="9732657" data-uid="8b33af2261">
         <input type="email" name="email_address" placeholder="you@example.com" required aria-label="Email address">
-        <button type="submit">Send me tomorrow's</button>
+        <button type="submit" id="signupBtn">Send me tomorrow's</button>
       </form>
       <div class="snote">No spam. Unsubscribe anytime.</div>
     </div>
@@ -383,6 +383,14 @@
 </div>
 
 <script>
+// No quiz on weekends: Friday through Sunday (Pacific) the next one is Monday's, not tomorrow's.
+const NEXT_IS_MONDAY = /Fri|Sat|Sun/.test(new Intl.DateTimeFormat("en-US", { timeZone: "America/Los_Angeles", weekday: "short" }).format(new Date()));
+const NEXT_DAY = NEXT_IS_MONDAY ? "Monday" : "tomorrow";
+const SEE_YOU = NEXT_IS_MONDAY ? "You're in. See you Monday at 6 AM." : "You're in. See you at 6 AM.";
+if(NEXT_IS_MONDAY){
+  document.getElementById("signupHead").textContent = "Get Monday's quiz by email";
+  document.getElementById("signupBtn").textContent = "Send me Monday's";
+}
 const EDITION_DATE = "2026-12-08";
 const PREV_EDITION = "2026-12-07";
 const EDITION_LABEL = "December 8, 2026";
@@ -801,7 +809,7 @@ function showResults(){
     if(rf){
       const ok = document.createElement("div");
       ok.className = "sok";
-      ok.textContent = "You're in. See you at 6 AM.";
+      ok.textContent = SEE_YOU;
       rf.parentNode.replaceChild(ok, rf);
       const rl = document.createElement("a");
       rl.href = "https://10everyday.kit.com/recommendations?email_address=" + encodeURIComponent(window.tenEmail || "");
@@ -832,10 +840,10 @@ function showResults(){
     flavor = "Solid work. You've got the big stories down. Now dig into the details.";
   } else if(score >= 4){
     rank = "Weekend Skimmer";
-    flavor = "You caught the headlines between coffee refills. Tomorrow's edition awaits.";
+    flavor = "You caught the headlines between coffee refills. " + (NEXT_IS_MONDAY ? "Monday" : "Tomorrow") + "'s edition awaits.";
   } else {
     rank = "Crossword-First Reader";
-    flavor = "Hey, the puzzles are a legitimate reason to buy the paper. Come back tomorrow and redeem yourself.";
+    flavor = "Hey, the puzzles are a legitimate reason to buy the paper. Come back " + NEXT_DAY + " and redeem yourself.";
   }
   // Holiday shop plug: speak to the score the player is looking at.
   const merchEl = document.getElementById("merchLine");
@@ -953,7 +961,7 @@ function showResults(){
     if(!su) return;
     const subEl = document.getElementById("ssub");
     if(subEl && !(stats && stats.streak >= 2)){
-      subEl.textContent = "Nice. Get tomorrow's in your inbox before you forget, plus 20% off merch.";
+      subEl.textContent = "Nice. Get " + NEXT_DAY + "'s in your inbox before you forget, plus 20% off merch.";
     }
     try { su.scrollIntoView({ behavior:"smooth", block:"center" }); }
     catch(e){ su.scrollIntoView(); }
@@ -1032,13 +1040,13 @@ render();
           ? "You're in. Your 20% code is on its way."
           : f.id === "kitFormPick"
           ? "You're in. The answer comes with the quiz in your inbox."
-          : "You're in. See you at 6 AM.";
+          : SEE_YOU;
         f.parentNode.replaceChild(ok, f);
         if(f.id === "kitFormPick"){
           const pf = document.querySelector("#pickSignup .pfine"); if(pf) pf.remove();
           // Do not ask again in the results signup box below.
           const rf = document.getElementById("kitForm");
-          if(rf){ const ok2 = document.createElement("div"); ok2.className = "sok"; ok2.textContent = "You're in. See you at 6 AM."; rf.parentNode.replaceChild(ok2, rf); }
+          if(rf){ const ok2 = document.createElement("div"); ok2.className = "sok"; ok2.textContent = SEE_YOU; rf.parentNode.replaceChild(ok2, rf); }
         }
         // Results-card signups go on to Kit's Recommendations page (custom forms never trigger Kit's popup).
         // Mid-quiz signups stay put so the game isn't interrupted; they get a link on the results card.

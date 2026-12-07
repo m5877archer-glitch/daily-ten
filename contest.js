@@ -268,7 +268,7 @@
     var sub;
     if (state.counted) sub = "Today's score of " + state.score + " counts.";
     else if (state.reason === "already") sub = "Only your first try each day counts.";
-    else if (state.reason === "late") sub = "See you tomorrow.";
+    else if (state.reason === "late") sub = "See you at the next quiz.";
     else sub = "";
     if (sub) el.appendChild(node("div", "cs", sub));
 

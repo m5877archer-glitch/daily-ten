@@ -126,6 +126,8 @@ function trackPath(path){
   function curWeek(ws){ var t = new Date().toLocaleDateString("en-CA",{timeZone:"America/New_York"}), c = 0; ws.forEach(function(w,i){ if(w.dates && w.dates[0] <= t) c = i; }); return c; }
   function el(tag, cls, text){ var n = document.createElement(tag); if(cls) n.className = cls; if(text != null) n.textContent = text; return n; }
   var $ = function(id){ return document.getElementById(id); };
+  // No quiz on weekends: Friday through Sunday (Pacific) the next one is Monday's.
+  var nextDay = /Fri|Sat|Sun/.test(new Intl.DateTimeFormat("en-US", { timeZone: "America/Los_Angeles", weekday: "short" }).format(new Date())) ? "Monday" : "tomorrow";
   var pacificToday = new Intl.DateTimeFormat("en-CA", { timeZone: "America/Los_Angeles", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date());
   var month = pacificToday < "2026-11-02" ? "2026-11" : pacificToday.slice(0, 7);
   var monthName = new Date(month + "-15T12:00:00Z").toLocaleString("en-US", { month: "long", timeZone: "UTC" });
@@ -188,7 +190,7 @@ function trackPath(path){
       actions.appendChild(nb);
       nb.onclick = function(){ T.openNameEditor(nb, nb, function(){ load(); }); };
       if(playedToday()){
-        actions.appendChild(el("div", "done", "You already played today's quiz, so today's score is on the board. Come back tomorrow for the next one."));
+        actions.appendChild(el("div", "done", "You already played today's quiz, so today's score is on the board. Come back " + nextDay + " for the next one."));
       } else {
         var play = el("a", "btn", "Play today's quiz"); play.href = "/";
         actions.appendChild(play);
@@ -285,7 +287,7 @@ b.weeks.forEach(function(w, i){ var th = el("th", i === cw ? "wk cur" : "wk"); v
       btn.disabled = true; btn.textContent = "Sending...";
       T.kitSubscribe(email).then(function(){
         T.track("/signup-league-page");
-        var ok = el("div", "sok", "Done. Look for it in your email tomorrow morning.");
+        var ok = el("div", "sok", "Done. Look for it in your email " + nextDay + " morning.");
         f.parentNode.replaceChild(ok, f);
       }).catch(function(){ T.track("/signup-league-page"); f.submit(); });
     });
