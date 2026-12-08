@@ -362,5 +362,12 @@
   "img/photos/fedexforum-game-2015.jpg": {
     "author": "Trev0B",
     "license": "CC BY-SA 4.0"
+  },
+  "img/photos/sofi-stadium-interior-2021.jpg": {
+    "author": "Troutfarm27",
+    "license": "CC BY-SA 4.0"
+  },
+  "img/photos/dictionary-through-lens.jpg": {
+    "error": "'imageinfo'"
   }
 }
