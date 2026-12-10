@@ -4,13 +4,17 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>News Quiz for Dec 10, 2026: Pelosi's Farewell, a Fed Rate Hike and the NBA Cup Final · 10Everyday</title>
+<meta property="og:image" content="https://10everyday.com/img/share-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="10Everyday.com, the news quiz that takes three minutes.">
 <meta name="description" content="Quiz for Thursday, December 10, 2026: Nancy Pelosi's farewell, the Fed's rate hike, Michael Jordan's $20 million gift, the NBA Cup final, Nobel Prize day and five more.">
 <meta property="og:title" content="10Everyday · Dec 10: Pelosi's Farewell, a Fed Rate Hike and the NBA Cup Final">
 <meta property="og:description" content="Ten questions on the day's news, answered in about three minutes.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://10everyday.com/">
 <meta property="og:site_name" content="10Everyday">
-<meta name="twitter:card" content="summary">
+<meta name="twitter:card" content="summary_large_image">
 <style>
   :root{
     --ink:#1c2733;
@@ -231,6 +235,7 @@
   }
   .signup button:hover{background:var(--ptdark);}
   .signup .snote{font-size:.75rem;color:#8a8272;margin-top:8px;}
+  .signup .calrem{display:block;margin-top:12px;font-size:.88rem;color:var(--ptdark);text-decoration:underline;}
   .signup .sok{
     font-weight:bold;color:var(--correct);font-size:1.05rem;margin:10px 0 4px;
   }
@@ -350,6 +355,7 @@
         <button type="submit" id="signupBtn">Send me tomorrow's</button>
       </form>
       <div class="snote">No spam. Unsubscribe anytime.</div>
+      <a class="calrem" id="calRem" href="/remind.ics" onclick="trackPath('/cal-add')">No email? Add a 7 AM weekday reminder to your calendar</a>
     </div>
     <div class="called" id="calledEl" hidden></div>
     <div class="predict" id="predictEl" hidden>
@@ -804,6 +810,7 @@ function showResults(){
   if(midEl) midEl.classList.remove("show");
   // Already subscribed mid-quiz: do not ask a second time.
   if(window.tenSubscribed){
+    const cr = document.getElementById("calRem"); if(cr) cr.style.display = "none";
     const rf = document.getElementById("kitForm");
     if(rf){
       const ok = document.createElement("div");
