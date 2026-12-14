@@ -2273,8 +2273,8 @@
   "partial": false
  },
  "2026-12-12": {
-  "visits": 14,
-  "pageviews": 106,
+  "visits": 18,
+  "pageviews": 120,
   "done": 5,
   "merch_view": 0,
   "merch_click": 0,
@@ -2292,12 +2292,38 @@
   "signup_pick": 0,
   "pick_ask": 1,
   "share_pressed": 0,
+  "shop_q_view": 5,
+  "merch_results_view_hi": 1,
   "picks": 1,
   "pick_split": {
    "1211-cup-sa-bos-o1": 1
   },
-  "shop_q_view": 5,
-  "merch_results_view_hi": 1,
+  "contest_board_pop": 1,
+  "partial": false
+ },
+ "2026-12-13": {
+  "visits": 14,
+  "pageviews": 140,
+  "done": 6,
+  "merch_view": 0,
+  "merch_click": 0,
+  "shop": 0,
+  "shop_q": 0,
+  "email": 0,
+  "share": 0,
+  "reddit": 0,
+  "facebook": 0,
+  "pt": 0,
+  "signups": 1,
+  "signup_mid": 0,
+  "signup_results": 1,
+  "signup_merch": 0,
+  "signup_pick": 0,
+  "pick_ask": 0,
+  "share_pressed": 1,
+  "contest_page": 1,
+  "shop_q_view": 6,
+  "merch_results_view_hi": 2,
   "contest_board_pop": 1,
   "partial": true
  }
