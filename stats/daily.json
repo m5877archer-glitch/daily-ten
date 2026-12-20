@@ -2492,9 +2492,37 @@
   "partial": false
  },
  "2026-12-19": {
-  "visits": 5,
-  "pageviews": 45,
-  "done": 2,
+  "visits": 16,
+  "pageviews": 120,
+  "done": 6,
+  "merch_view": 0,
+  "merch_click": 0,
+  "shop": 0,
+  "shop_q": 0,
+  "email": 0,
+  "share": 0,
+  "reddit": 0,
+  "facebook": 0,
+  "pt": 0,
+  "signups": 0,
+  "signup_mid": 0,
+  "signup_results": 0,
+  "signup_merch": 0,
+  "signup_pick": 0,
+  "pick_ask": 1,
+  "share_pressed": 0,
+  "shop_q_view": 6,
+  "merch_results_view_hi": 3,
+  "picks": 1,
+  "pick_split": {
+   "1218-cfp-iu-byu-o1": 1
+  },
+  "partial": false
+ },
+ "2026-12-20": {
+  "visits": 4,
+  "pageviews": 22,
+  "done": 1,
   "merch_view": 0,
   "merch_click": 0,
   "shop": 0,
@@ -2511,7 +2539,8 @@
   "signup_pick": 0,
   "pick_ask": 0,
   "share_pressed": 0,
-  "shop_q_view": 2,
+  "merch_results_view_hi": 1,
+  "shop_q_view": 1,
   "partial": true
  }
 }
