@@ -2520,9 +2520,9 @@
   "partial": false
  },
  "2026-12-20": {
-  "visits": 4,
-  "pageviews": 22,
-  "done": 1,
+  "visits": 22,
+  "pageviews": 104,
+  "done": 5,
   "merch_view": 0,
   "merch_click": 0,
   "shop": 0,
@@ -2539,8 +2539,39 @@
   "signup_pick": 0,
   "pick_ask": 0,
   "share_pressed": 0,
-  "merch_results_view_hi": 1,
-  "shop_q_view": 1,
+  "shop_q_view": 5,
+  "merch_results_view_hi": 2,
+  "partial": false
+ },
+ "2026-12-21": {
+  "visits": 17,
+  "pageviews": 159,
+  "done": 7,
+  "merch_view": 0,
+  "merch_click": 0,
+  "shop": 0,
+  "shop_q": 0,
+  "email": 2,
+  "share": 1,
+  "reddit": 0,
+  "facebook": 0,
+  "pt": 0,
+  "signups": 0,
+  "signup_mid": 0,
+  "signup_results": 0,
+  "signup_merch": 0,
+  "signup_pick": 0,
+  "pick_ask": 0,
+  "share_pressed": 0,
+  "contest_in": 6,
+  "shop_q_view": 8,
+  "contest_board_pop": 3,
+  "picks": 1,
+  "pick_split": {
+   "1221-mnf-ne-kc-o1": 1
+  },
+  "called_right": 1,
+  "merch_results_view_hi": 2,
   "partial": true
  }
 }
