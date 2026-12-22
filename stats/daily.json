@@ -2544,9 +2544,9 @@
   "partial": false
  },
  "2026-12-21": {
-  "visits": 17,
-  "pageviews": 159,
-  "done": 7,
+  "visits": 31,
+  "pageviews": 308,
+  "done": 12,
   "merch_view": 0,
   "merch_click": 0,
   "shop": 0,
@@ -2562,16 +2562,49 @@
   "signup_merch": 0,
   "signup_pick": 0,
   "pick_ask": 0,
-  "share_pressed": 0,
-  "contest_in": 6,
-  "shop_q_view": 8,
-  "contest_board_pop": 3,
+  "share_pressed": 1,
+  "shop_q_view": 16,
+  "contest_in": 13,
+  "contest_board_pop": 6,
+  "merch_results_view_hi": 4,
   "picks": 1,
   "pick_split": {
    "1221-mnf-ne-kc-o1": 1
   },
   "called_right": 1,
-  "merch_results_view_hi": 2,
+  "partial": false
+ },
+ "2026-12-22": {
+  "visits": 13,
+  "pageviews": 142,
+  "done": 7,
+  "merch_view": 0,
+  "merch_click": 0,
+  "shop": 0,
+  "shop_q": 0,
+  "email": 1,
+  "share": 0,
+  "reddit": 0,
+  "facebook": 0,
+  "pt": 0,
+  "signups": 0,
+  "signup_mid": 0,
+  "signup_results": 0,
+  "signup_merch": 0,
+  "signup_pick": 0,
+  "pick_ask": 0,
+  "share_pressed": 0,
+  "contest_in": 6,
+  "shop_q_view": 9,
+  "picks": 1,
+  "pick_split": {
+   "1222-tnf-hou-phi-o1": 1
+  },
+  "called_wrong": 1,
+  "contest_group_pop": 1,
+  "merch_results_view_hi": 3,
+  "league_view": 1,
+  "contest_board_pop": 3,
   "partial": true
  }
 }
