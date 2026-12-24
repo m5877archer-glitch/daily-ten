@@ -61,7 +61,8 @@ jobs:
                                "2026-11-03": "10Everyday, the Election Day edition",
                                "2026-12-04": "10Everyday, Friday December 4: 6 days to order gifts for Christmas",
                                "2026-12-08": "10Everyday, Tuesday December 8: 2 days to order gifts for Christmas",
-                               "2026-12-10": "10Everyday, Thursday December 10: last day to order gifts for Christmas"}
+                               "2026-12-10": "10Everyday, Thursday December 10: last day to order gifts for Christmas",
+                               "2026-12-25": "Merry Christmas from 10Everyday"}
           subject = SUBJECT_OVERRIDES.get(target.date().isoformat(), subject)
 
           print("Now:      " + now.isoformat())
@@ -104,6 +105,9 @@ jobs:
           GIFTS = [("ornament", "ornament.jpg"), ("pint glass", "pint-glass.jpg"), ("candle", "candle.jpg"),
                    ("hoodie", "hoodie-front.jpg"), ("coaster", "coaster.jpg")]
           def merch_block():
+              # No shop pitch on Christmas Day.
+              if target.date().isoformat() == "2026-12-25":
+                  return ""
               name, img = GIFTS[target.timetuple().tm_yday % len(GIFTS)]
               shop = "https://10everyday.com/shop"
               # QUIZ25 holiday promo (Nov 30, 2026): /shop applies the code through Dec 10.
@@ -216,7 +220,7 @@ jobs:
                   print("Edition note: " + note.get("title", ""))
                   parts.insert(0, '<div style="border:2px solid #1c2733;background:#fffdf6;padding:14px 16px;margin:0 0 18px;text-align:center;">'
                                '<p style="font-size:20px;margin:0 0 6px;"><strong>' + html.escape(note.get("title", "")) + '</strong></p>'
-                               '<p style="font-size:16px;line-height:1.45;margin:0;">' + html.escape(note["text"]) + '</p></div>')
+                               '<p style="font-size:16px;line-height:1.45;margin:0;">' + html.escape(note["text"]).replace("\n", "<br>") + '</p></div>')
               res = latest_resolved(path)
               if res:
                   print("Prediction payoff: " + res["q"] + " -> " + res["answer"])
