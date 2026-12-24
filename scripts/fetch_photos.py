@@ -56,9 +56,14 @@ def commons_credit(name):
             "license": strip(meta.get("LicenseShortName", {}).get("value"))}
 
 def credits(photos):
-    out = {}
+    # Keep credits already looked up, so a busy Commons API can't wipe them.
+    try:
+        with open("img/photos-credits.json") as fh:
+            out = json.load(fh)
+    except Exception:
+        out = {}
     for p in photos:
-        if p.get("commons_file"):
+        if p.get("commons_file") and not out.get(p["file"], {}).get("license"):
             try:
                 out[p["file"]] = commons_credit(p["commons_file"])
             except Exception as e:
