@@ -630,6 +630,48 @@
       "commons_file": "Carmel-by-the-Sea.jpg",
       "page": "https://commons.wikimedia.org/wiki/File:Carmel-by-the-Sea.jpg",
       "credit": "Carmel-by-the-Sea, California. Photo: Greghenderson2006 / Wikimedia Commons"
+    },
+    {
+      "file": "img/photos/christmas-truce-1914.jpg",
+      "commons_file": "The_Christmas_Truce_on_the_Western_Front,_1914_Q50721.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:The_Christmas_Truce_on_the_Western_Front,_1914_Q50721.jpg",
+      "credit": "British and German officers meeting on Christmas 1914. Photo: Imperial War Museums"
+    },
+    {
+      "file": "img/photos/cand-chapel-0.jpg",
+      "commons_file": "Stille-Nacht-Kapelle.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Stille-Nacht-Kapelle.jpg",
+      "credit": "cand"
+    },
+    {
+      "file": "img/photos/cand-chapel-1.jpg",
+      "commons_file": "Silent-Night-Chapel.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Silent-Night-Chapel.jpg",
+      "credit": "cand"
+    },
+    {
+      "file": "img/photos/cand-chapel-2.jpg",
+      "commons_file": "Stille-Nacht-Kapelle_Oberndorf.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Stille-Nacht-Kapelle_Oberndorf.jpg",
+      "credit": "cand"
+    },
+    {
+      "file": "img/photos/cand-chapel-3.jpg",
+      "commons_file": "Stille_Nacht_Kapelle_Oberndorf.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Stille_Nacht_Kapelle_Oberndorf.jpg",
+      "credit": "cand"
+    },
+    {
+      "file": "img/photos/cand-chapel-4.jpg",
+      "commons_file": "Oberndorf_Stille-Nacht-Kapelle.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Oberndorf_Stille-Nacht-Kapelle.jpg",
+      "credit": "cand"
+    },
+    {
+      "file": "img/photos/cand-norad.jpg",
+      "commons_file": "NORADNorth-Portal.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:NORADNorth-Portal.jpg",
+      "credit": "cand"
     }
   ]
 }
