@@ -368,43 +368,54 @@
     "license": "CC BY-SA 4.0"
   },
   "img/photos/us-capitol-night-2006.jpg": {
-    "author": "Diliff",
-    "license": "Public domain"
+    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
   },
   "img/photos/federal-reserve-dc-2024.jpg": {
-    "author": "Tony Webster",
-    "license": "CC BY 2.0"
+    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
   },
   "img/photos/japanese-macaque-jigokudani-2018.jpg": {
-    "author": "Frank Schulenburg",
-    "license": "CC BY-SA 4.0"
+    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
   },
   "img/photos/family-watching-tv-1958.jpg": {
-    "author": "Evert F. Baumgardner",
-    "license": "Public domain"
+    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
   },
   "img/photos/justice-department-dc.jpg": {
-    "author": "Tony Webster from Portland, Oregon, United States",
-    "license": "CC BY 2.0"
+    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
   },
   "img/photos/jfk-airport-2010.jpg": {
-    "author": "Matti Blume",
-    "license": "CC BY-SA 4.0"
+    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
   },
   "img/photos/us-capitol-dome-2006.jpg": {
-    "author": "Diliff",
-    "license": "CC BY 2.5"
+    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
   },
   "img/photos/ohare-concourse-b-2016.jpg": {
-    "author": "Dllu",
-    "license": "CC BY-SA 4.0"
+    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
   },
   "img/photos/reindeer-2014.jpg": {
-    "author": "Arild V\u00e5gen",
-    "license": "CC BY-SA 4.0"
+    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
   },
   "img/photos/carmel-coast-2011.jpg": {
-    "author": "Greghenderson2006",
-    "license": "CC BY-SA 4.0"
+    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+  },
+  "img/photos/christmas-truce-1914.jpg": {
+    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+  },
+  "img/photos/cand-chapel-0.jpg": {
+    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+  },
+  "img/photos/cand-chapel-1.jpg": {
+    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+  },
+  "img/photos/cand-chapel-2.jpg": {
+    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+  },
+  "img/photos/cand-chapel-3.jpg": {
+    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+  },
+  "img/photos/cand-chapel-4.jpg": {
+    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+  },
+  "img/photos/cand-norad.jpg": {
+    "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
   }
 }

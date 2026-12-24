@@ -1,3 +1,8 @@
 img/photos/stadium-night.jpg  page: HTTP Error 401: Unauthorized; download: HTTP Error 401: Unauthorized
 img/photos/gas-price-sign.jpg  page: HTTP Error 401: Unauthorized; download: HTTP Error 401: Unauthorized
 img/photos/nyse-bw.jpg  page: HTTP Error 401: Unauthorized; download: HTTP Error 401: Unauthorized
+img/photos/cand-chapel-0.jpg  commons: HTTP Error 404: Not Found
+img/photos/cand-chapel-1.jpg  commons: HTTP Error 404: Not Found
+img/photos/cand-chapel-2.jpg  commons: HTTP Error 404: Not Found
+img/photos/cand-chapel-3.jpg  commons: HTTP Error 404: Not Found
+img/photos/cand-chapel-4.jpg  commons: HTTP Error 404: Not Found
