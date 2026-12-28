@@ -36,7 +36,7 @@
     "license": "CC BY-SA 2.0"
   },
   "img/photos/td-garden-celtics.jpg": {
-    "author": "Beno\u00eet Prieur",
+    "author": "Benoît Prieur",
     "license": "CC0"
   },
   "img/photos/ryman-stage.jpg": {
@@ -68,7 +68,7 @@
     "license": "CC BY-SA 3.0"
   },
   "img/photos/ave-train-seville.jpg": {
-    "author": "Emilio J. Rodr\u00edguez Posada",
+    "author": "Emilio J. Rodríguez Posada",
     "license": "CC BY-SA 3.0"
   },
   "img/photos/ohio-statehouse.jpg": {
@@ -216,7 +216,7 @@
     "license": "CC BY-SA 4.0"
   },
   "img/photos/nasdaq-marketsite-2015.jpg": {
-    "author": "Luca Marf\u00e8 at Italia all'ONU",
+    "author": "Luca Marfè at Italia all'ONU",
     "license": "CC BY 2.0"
   },
   "img/photos/us-capitol-west-front-full.jpg": {
@@ -236,7 +236,7 @@
     "license": "CC BY 2.0"
   },
   "img/photos/washington-artcc-controllers.jpg": {
-    "author": "Work of the United States Federal Government under the terms of 17 U.S.C. \u00a7 105",
+    "author": "Work of the United States Federal Government under the terms of 17 U.S.C. § 105",
     "license": "Public domain"
   },
   "img/photos/senate-chamber-desks.jpg": {
@@ -400,7 +400,7 @@
     "license": "CC BY-SA 4.0"
   },
   "img/photos/reindeer-2014.jpg": {
-    "author": "Arild V\u00e5gen",
+    "author": "Arild Vågen",
     "license": "CC BY-SA 4.0"
   },
   "img/photos/carmel-coast-2011.jpg": {
@@ -415,32 +415,8 @@
     "author": "Unknown authorUnknown author",
     "license": "Public domain"
   },
-  "img/photos/cand-nfl-0.jpg": {
+  "img/photos/levis-stadium-aerial.jpg": {
     "author": "U.S. Customs and Border Protection",
     "license": "Public domain"
-  },
-  "img/photos/cand-nfl-1.jpg": {
-    "error": "'imageinfo'"
-  },
-  "img/photos/cand-nfl-2.jpg": {
-    "author": "Usbduong33",
-    "license": "CC BY-SA 4.0"
-  },
-  "img/photos/cand-nfl-3.jpg": {
-    "error": "'imageinfo'"
-  },
-  "img/photos/cand-nfl-4.jpg": {
-    "author": "Torsten Bolten",
-    "license": "CC BY-SA 3.0"
-  },
-  "img/photos/cand-nfl-5.jpg": {
-    "error": "'imageinfo'"
-  },
-  "img/photos/cand-nfl-6.jpg": {
-    "author": "Evgeny Negin",
-    "license": "CC0"
-  },
-  "img/photos/cand-nfl-7.jpg": {
-    "error": "'imageinfo'"
   }
 }
