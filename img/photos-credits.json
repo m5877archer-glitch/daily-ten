@@ -414,5 +414,33 @@
   "img/photos/norad-cheyenne-mountain.jpg": {
     "author": "Unknown authorUnknown author",
     "license": "Public domain"
+  },
+  "img/photos/cand-nfl-0.jpg": {
+    "author": "U.S. Customs and Border Protection",
+    "license": "Public domain"
+  },
+  "img/photos/cand-nfl-1.jpg": {
+    "error": "'imageinfo'"
+  },
+  "img/photos/cand-nfl-2.jpg": {
+    "author": "Usbduong33",
+    "license": "CC BY-SA 4.0"
+  },
+  "img/photos/cand-nfl-3.jpg": {
+    "error": "'imageinfo'"
+  },
+  "img/photos/cand-nfl-4.jpg": {
+    "author": "Torsten Bolten",
+    "license": "CC BY-SA 3.0"
+  },
+  "img/photos/cand-nfl-5.jpg": {
+    "error": "'imageinfo'"
+  },
+  "img/photos/cand-nfl-6.jpg": {
+    "author": "Evgeny Negin",
+    "license": "CC0"
+  },
+  "img/photos/cand-nfl-7.jpg": {
+    "error": "'imageinfo'"
   }
 }
