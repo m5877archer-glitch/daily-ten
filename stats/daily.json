@@ -2733,9 +2733,9 @@
   "partial": false
  },
  "2026-12-27": {
-  "visits": 2,
-  "pageviews": 4,
-  "done": 0,
+  "visits": 29,
+  "pageviews": 175,
+  "done": 7,
   "merch_view": 0,
   "merch_click": 0,
   "shop": 0,
@@ -2750,8 +2750,43 @@
   "signup_results": 0,
   "signup_merch": 0,
   "signup_pick": 0,
-  "pick_ask": 0,
+  "pick_ask": 1,
+  "share_pressed": 1,
+  "picks": 1,
+  "pick_split": {
+   "1225-xmas-lar-sea-o1": 1
+  },
+  "contest_board_pop": 2,
+  "partial": false
+ },
+ "2026-12-28": {
+  "visits": 26,
+  "pageviews": 270,
+  "done": 13,
+  "merch_view": 0,
+  "merch_click": 0,
+  "shop": 3,
+  "shop_q": 0,
+  "email": 7,
+  "share": 0,
+  "reddit": 0,
+  "facebook": 0,
+  "pt": 0,
+  "signups": 0,
+  "signup_mid": 0,
+  "signup_results": 0,
+  "signup_merch": 0,
+  "signup_pick": 0,
+  "pick_ask": 1,
   "share_pressed": 0,
+  "picks": 1,
+  "pick_split": {
+   "1228-mnf-nyg-det-o2": 1
+  },
+  "contest_in": 11,
+  "shop_q_view": 13,
+  "contest_board_pop": 1,
+  "merch_results_view_hi": 3,
   "partial": true
  }
 }
