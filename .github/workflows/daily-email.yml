@@ -62,7 +62,9 @@ jobs:
                                "2026-12-04": "10Everyday, Friday December 4: 6 days to order gifts for Christmas",
                                "2026-12-08": "10Everyday, Tuesday December 8: 2 days to order gifts for Christmas",
                                "2026-12-10": "10Everyday, Thursday December 10: last day to order gifts for Christmas",
-                               "2026-12-25": "Merry Christmas from 10Everyday"}
+                               "2026-12-25": "Merry Christmas from 10Everyday",
+                               "2026-12-31": "10Everyday, the New Year's Eve edition",
+                               "2027-01-01": "Happy 2027 from 10Everyday"}
           subject = SUBJECT_OVERRIDES.get(target.date().isoformat(), subject)
 
           print("Now:      " + now.isoformat())
@@ -105,8 +107,8 @@ jobs:
           GIFTS = [("ornament", "ornament.jpg"), ("pint glass", "pint-glass.jpg"), ("candle", "candle.jpg"),
                    ("hoodie", "hoodie-front.jpg"), ("coaster", "coaster.jpg")]
           def merch_block():
-              # No shop pitch on Christmas Day.
-              if target.date().isoformat() == "2026-12-25":
+              # No shop pitch on Christmas Day or New Year's Day.
+              if target.date().isoformat() in ("2026-12-25", "2027-01-01"):
                   return ""
               name, img = GIFTS[target.timetuple().tm_yday % len(GIFTS)]
               shop = "https://10everyday.com/shop"
