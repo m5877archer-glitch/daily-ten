@@ -419,19 +419,8 @@
     "author": "U.S. Customs and Border Protection",
     "license": "Public domain"
   },
-  "img/photos/times-square-a.jpg": {
+  "img/photos/times-square-dusk.jpg": {
     "author": "Terabass",
     "license": "CC BY-SA 3.0"
-  },
-  "img/photos/times-square-b.jpg": {
-    "author": "chensiyuan",
-    "license": "CC BY-SA 4.0"
-  },
-  "img/photos/times-square-c.jpg": {
-    "error": "'imageinfo'"
-  },
-  "img/photos/times-square-d.jpg": {
-    "author": "Daniel Schwen",
-    "license": "CC BY-SA 2.5"
   }
 }
