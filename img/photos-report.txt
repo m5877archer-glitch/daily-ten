@@ -1,3 +1,21 @@
 img/photos/stadium-night.jpg  page: HTTP Error 401: Unauthorized; download: HTTP Error 401: Unauthorized
 img/photos/gas-price-sign.jpg  page: HTTP Error 401: Unauthorized; download: HTTP Error 401: Unauthorized
 img/photos/nyse-bw.jpg  page: HTTP Error 401: Unauthorized; download: HTTP Error 401: Unauthorized
+img/photos/zz-msg-2.jpg  commons: HTTP Error 404: Not Found
+img/photos/zz-msg-3.jpg  commons: HTTP Error 404: Not Found
+img/photos/zz-msg-4.jpg  commons: HTTP Error 404: Not Found
+img/photos/zz-msg-5.jpg  commons: HTTP Error 404: Not Found
+img/photos/zz-msg-7.jpg  commons: HTTP Error 404: Not Found
+img/photos/zz-fw-1.jpg  commons: HTTP Error 404: Not Found
+img/photos/zz-fw-4.jpg  commons: HTTP Error 404: Not Found
+img/photos/zz-fw-5.jpg  commons: HTTP Error 404: Not Found
+img/photos/zz-fw-6.jpg  commons: HTTP Error 404: Not Found
+img/photos/zz-fw-7.jpg  commons: HTTP Error 404: Not Found
+img/photos/zz-fw-8.jpg  commons: HTTP Error 404: Not Found
+img/photos/zz-pas-1.jpg  commons: HTTP Error 404: Not Found
+img/photos/zz-pas-3.jpg  commons: HTTP Error 404: Not Found
+img/photos/zz-pas-4.jpg  commons: HTTP Error 404: Not Found
+img/photos/zz-pas-5.jpg  commons: HTTP Error 404: Not Found
+img/photos/zz-pas-7.jpg  commons: HTTP Error 404: Not Found
+img/photos/zz-pas-8.jpg  commons: HTTP Error 404: Not Found
+img/photos/zz-pas-9.jpg  commons: HTTP Error 404: Not Found

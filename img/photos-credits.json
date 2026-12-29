@@ -422,5 +422,95 @@
   "img/photos/times-square-dusk.jpg": {
     "author": "Terabass",
     "license": "CC BY-SA 3.0"
+  },
+  "img/photos/zz-msg-0.jpg": {
+    "author": "Rich Mitchell from New York, NY",
+    "license": "CC BY 2.0"
+  },
+  "img/photos/zz-msg-1.jpg": {
+    "author": "Ajay Suresh from New York, NY, USA",
+    "license": "CC BY 2.0"
+  },
+  "img/photos/zz-msg-2.jpg": {
+    "error": "'imageinfo'"
+  },
+  "img/photos/zz-msg-3.jpg": {
+    "error": "'imageinfo'"
+  },
+  "img/photos/zz-msg-4.jpg": {
+    "error": "'imageinfo'"
+  },
+  "img/photos/zz-msg-5.jpg": {
+    "error": "'imageinfo'"
+  },
+  "img/photos/zz-msg-6.jpg": {
+    "author": "Firefox13",
+    "license": "CC BY-SA 3.0"
+  },
+  "img/photos/zz-msg-7.jpg": {
+    "error": "'imageinfo'"
+  },
+  "img/photos/zz-fw-0.jpg": {
+    "author": "Ondrejk",
+    "license": "Public domain"
+  },
+  "img/photos/zz-fw-1.jpg": {
+    "error": "'imageinfo'"
+  },
+  "img/photos/zz-fw-2.jpg": {
+    "author": "See below",
+    "license": "Public domain"
+  },
+  "img/photos/zz-fw-3.jpg": {
+    "author": "user:AngMoKio",
+    "license": "CC BY-SA 2.5"
+  },
+  "img/photos/zz-fw-4.jpg": {
+    "error": "'imageinfo'"
+  },
+  "img/photos/zz-fw-5.jpg": {
+    "error": "'imageinfo'"
+  },
+  "img/photos/zz-fw-6.jpg": {
+    "error": "'imageinfo'"
+  },
+  "img/photos/zz-fw-7.jpg": {
+    "error": "'imageinfo'"
+  },
+  "img/photos/zz-fw-8.jpg": {
+    "error": "'imageinfo'"
+  },
+  "img/photos/zz-pas-0.jpg": {
+    "author": "PMHauge at English Wikipedia",
+    "license": "CC BY-SA 3.0"
+  },
+  "img/photos/zz-pas-1.jpg": {
+    "error": "'imageinfo'"
+  },
+  "img/photos/zz-pas-2.jpg": {
+    "author": "Hans van Riet",
+    "license": "CC BY-SA 3.0"
+  },
+  "img/photos/zz-pas-3.jpg": {
+    "error": "'imageinfo'"
+  },
+  "img/photos/zz-pas-4.jpg": {
+    "error": "'imageinfo'"
+  },
+  "img/photos/zz-pas-5.jpg": {
+    "error": "'imageinfo'"
+  },
+  "img/photos/zz-pas-6.jpg": {
+    "author": "Giodude at English Wikipedia",
+    "license": "Public domain"
+  },
+  "img/photos/zz-pas-7.jpg": {
+    "error": "'imageinfo'"
+  },
+  "img/photos/zz-pas-8.jpg": {
+    "error": "'imageinfo'"
+  },
+  "img/photos/zz-pas-9.jpg": {
+    "error": "'imageinfo'"
   }
 }
