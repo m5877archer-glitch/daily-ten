@@ -672,6 +672,36 @@
       "commons_file": "Pasadena_City_Hall.jpg",
       "page": "https://commons.wikimedia.org/wiki/File:Pasadena_City_Hall.jpg",
       "credit": "Pasadena City Hall in California. Photo: PMHauge / Wikimedia Commons"
+    },
+    {
+      "file": "img/photos/school-bus-shelby-county.jpg",
+      "commons_file": "Shelby_County_Bus_99-55.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Shelby_County_Bus_99-55.jpg",
+      "credit": "A school bus in Alabama. Photo: Civilengtiger / Wikimedia Commons"
+    },
+    {
+      "file": "img/photos/golden-gate-bridge-day.jpg",
+      "commons_file": "GoldenGateBridge-001.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:GoldenGateBridge-001.jpg",
+      "credit": "The Golden Gate Bridge in San Francisco. Photo: Rich Niewiroski Jr. / Wikimedia Commons"
+    },
+    {
+      "file": "img/photos/las-vegas-strip-2012.jpg",
+      "commons_file": "Las_Vegas_(Nevada,_USA),_The_Strip_--_2012_--_6232.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Las_Vegas_(Nevada,_USA),_The_Strip_--_2012_--_6232.jpg",
+      "credit": "The Las Vegas Strip. Photo: Dietmar Rabich / Wikimedia Commons, CC BY-SA 4.0"
+    },
+    {
+      "file": "img/photos/basketball-net-arena.jpg",
+      "commons_file": "Basketball_net.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Basketball_net.jpg",
+      "credit": "A basketball net. Photo: Justin Smith / Wikimedia Commons"
+    },
+    {
+      "file": "img/photos/graceland-front.jpg",
+      "commons_file": "Graceland_front.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Graceland_front.jpg",
+      "credit": "Graceland, Elvis Presley's home. Photo: Wikimedia Commons"
     }
   ]
 }
